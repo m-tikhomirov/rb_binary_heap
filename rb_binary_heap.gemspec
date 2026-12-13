@@ -7,6 +7,6 @@ Gem::Specification.new do |s|
   s.email       = ""
   s.files       = ["lib/rb_binary_heap.rb"]
   s.homepage    =
-      "https://github.com/metacircu1ar/rb_binary_heap"
+      "https://github.com/m-tikhomirov/rb_binary_heap"
   s.license       = "MIT"
 end
